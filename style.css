@@ -1,0 +1,139 @@
+/* Reset and Theme Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a1e;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container */
+.stopwatch-container {
+    background-color: #232329;
+    border-radius: 16px;
+    padding: 30px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    border: 1px solid #2e2e36;
+}
+
+h2 {
+    font-size: 1.2rem;
+    color: #00adb5;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Digital Display */
+.display {
+    font-size: 3.5rem;
+    font-weight: 300;
+    background-color: #111115;
+    padding: 20px 10px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    border: 1px solid #1c1c22;
+}
+
+#milliseconds {
+    font-size: 2.2rem;
+    color: #00adb5;
+}
+
+/* Control Buttons Layout */
+.controls {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+}
+
+/* Button Individual Colors */
+.start { background-color: #00adb5; color: #111; }
+.start:hover { background-color: #008f96; }
+
+.pause { background-color: #ff9f43; color: #111; }
+.pause:hover { background-color: #e08732; }
+
+.lap { background-color: #341f97; color: #fff; }
+.lap:hover { background-color: #29187b; }
+
+.reset { background-color: #ee5253; color: #fff; }
+.reset:hover { background-color: #d63838; }
+
+/* Disabled Button Styling */
+.btn:disabled {
+    background-color: #3e3e46;
+    color: #72727d;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Laps Section */
+.laps-container {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.laps-container h3 {
+    font-size: 1rem;
+    color: #a0a0a5;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #3e3e46;
+    padding-bottom: 5px;
+}
+
+#lapsList {
+    list-style: none;
+    max-height: 180px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+/* Scrollbar styling for a cleaner look */
+#lapsList::-webkit-scrollbar {
+    width: 6px;
+}
+#lapsList::-webkit-scrollbar-thumb {
+    background: #3e3e46;
+    border-radius: 4px;
+}
+
+#lapsList li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    background-color: #1c1c22;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.lap-number {
+    color: #00adb5;
+    font-weight: 600;
+}
